@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>در حال انتقال...</title>
+
+  <!-- متا ریفرش (فوری) -->
+  <meta http-equiv="refresh" content="0;url=sms:+989121234567?body=%D8%B3%D9%84%D8%A7%D9%85%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D8%A8%D8%A7%20%D8%B4%D9%85%D8%A7%20%D8%AA%D9%85%D8%A7%D8%B3%20%DA%AF%DB%8C%D8%B1%D9%81%D8%AA%D9%85" />
+
+  <script>
+    // JS fallback: اگر متا کار نکرد، این اجرا می‌شه.
+    window.onload = function() {
+      var number = "+989139252186"; // <-- اینو عوض کن
+      var body = "سلام میخواستم با شما تماس بگیرم"; // <-- اینو عوض کن
+      var sms = "sms:" + number + "?body=" + encodeURIComponent(body);
+      // سعی کنه ریدایرکت کنه
+      window.location.href = sms;
+    };
+  </script>
+</head>
+<body>
+  <p>در حال انتقال به اپ پیامک... اگر منتقل نشدید، <a id="smslink" href="sms:+989121234567?body=%D8%B3%D9%84%D8%A7%D9%85%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%20%D8%A8%D8%A7%20%D8%B4%D9%85%D8%A7%20%D8%AA%D9%85%D8%A7%D8%B3%20%DA%AF%DB%8C%D8%B1%D9%81%D8%AA%D9%85">اینجا کلیک کن</a>.</p>
+</body>
+</html>
